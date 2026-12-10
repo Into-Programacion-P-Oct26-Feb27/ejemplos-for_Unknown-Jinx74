@@ -1,13 +1,23 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
  */
 package paquete01;
 
 /**
  *
- * @author VEL-USER
+ * @author reroes
  */
 public class Ejemplo081 {
- for (int i<=)   
+    public static void main(String[] args) {
+               
+        for (int i = 1; i <= 5; i++){
+        System.out.println();
+        }
+        System.out.println("Fin");
+        
+        
+    }
 }
+/*System.out.println(); actua como un salto de linea*/
