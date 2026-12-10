@@ -9,5 +9,5 @@ package paquete01;
  * @author VEL-USER
  */
 public class Ejemplo081 {
-    
+ for (int i<=)   
 }
